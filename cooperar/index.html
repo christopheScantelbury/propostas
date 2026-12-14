@@ -5,64 +5,84 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Cooperar Climatização | Ar-condicionado em Blumenau</title>
+<meta name="description" content="Projetos e instalação de ar-condicionado para casas e empresas">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cooperar Climatização | Ar-condicionado em Blumenau">
+<meta property="og:description" content="Amostra de site feita para a Cooperar Climatização. Toque para ver como ficaria.">
+<meta property="og:image" content="https://christophescantelbury.github.io/propostas/cooperar/previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://christophescantelbury.github.io/propostas/cooperar/">
 <style>
   :root { --cor: #047857; --texto: #1f2937; --suave: #6b7280; --fundo: #f8fafc; }
   * { box-sizing: border-box; margin: 0; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: #fff; line-height: 1.5; }
-  .proposta { background: #111827; color: #f9fafb; font-size: .85rem; text-align: center; padding: .5rem 1rem; }
+  html { scroll-behavior: smooth; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: #fff; line-height: 1.55; }
+  a { color: inherit; }
+  .proposta { background: #111827; color: #f9fafb; font-size: .8rem; text-align: center; padding: .45rem 1rem; }
   .proposta b { color: #fde68a; }
-  header { background: var(--cor); color: #fff; padding: 3.5rem 1.25rem 3rem; }
-  .caixa { max-width: 960px; margin: 0 auto; }
+  .caixa { max-width: 980px; margin: 0 auto; }
+  nav { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid #e5e7eb; padding: .6rem 1.25rem; }
+  nav .caixa { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .marca { display: flex; align-items: center; gap: .6rem; font-weight: 800; }
+  .sigla { width: 2.3rem; height: 2.3rem; border-radius: .6rem; background: var(--cor); color: #fff; display: grid; place-items: center; font-size: .95rem; }
+  nav .btn { padding: .55rem .9rem; font-size: .9rem; }
+  header { background: linear-gradient(135deg, var(--cor), color-mix(in srgb, var(--cor) 62%, #000)); color: #fff; padding: 3.5rem 1.25rem 4rem; position: relative; overflow: hidden; }
+  header::after { content: ""; position: absolute; right: -6rem; top: -6rem; width: 22rem; height: 22rem; border-radius: 50%; background: rgba(255,255,255,.08); }
+  header .caixa { position: relative; z-index: 1; }
   .selo { display: inline-block; background: rgba(255,255,255,.18); border-radius: 999px; padding: .25rem .8rem; font-size: .85rem; }
-  h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.15; margin: .9rem 0 .6rem; }
+  h1 { font-size: clamp(2rem, 5.4vw, 3rem); line-height: 1.12; margin: .9rem 0 .7rem; max-width: 20ch; letter-spacing: -.01em; }
   .sub { font-size: 1.1rem; opacity: .92; max-width: 38rem; }
-  .nota { margin-top: 1rem; font-weight: 600; }
-  .estrelas { color: #fde68a; letter-spacing: .1em; }
-  .botoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.6rem; }
-  .btn { display: inline-flex; align-items: center; gap: .5rem; padding: .85rem 1.3rem; border-radius: .6rem; font-weight: 700; text-decoration: none; }
+  .botoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.7rem; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .9rem 1.35rem; border-radius: .7rem; font-weight: 700; text-decoration: none; }
   .btn-zap { background: #22c55e; color: #fff; }
   .btn-tel { background: #fff; color: var(--cor); }
-  section { padding: 3rem 1.25rem; }
+  .btn-cor { background: var(--cor); color: #fff; }
+  section { padding: 3.2rem 1.25rem; }
   section.cinza { background: var(--fundo); }
-  h2 { font-size: 1.5rem; margin-bottom: 1.25rem; }
-  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
-  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: .8rem; padding: 1.2rem; }
-  .card .icone { width: 2.4rem; height: 2.4rem; border-radius: .6rem; background: var(--cor); color: #fff; display: grid; place-items: center; font-weight: 700; margin-bottom: .7rem; }
-  .passos { counter-reset: passo; list-style: none; padding: 0; display: grid; gap: .8rem; }
-  .passos li { counter-increment: passo; padding-left: 2.6rem; position: relative; }
-  .passos li::before { content: counter(passo); position: absolute; left: 0; top: 0; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--cor); color: #fff; display: grid; place-items: center; font-weight: 700; }
+  h2 { font-size: 1.6rem; margin-bottom: 1.3rem; letter-spacing: -.01em; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: .9rem; padding: 1.25rem; }
+  .card .icone { width: 2.4rem; height: 2.4rem; border-radius: .6rem; background: color-mix(in srgb, var(--cor) 14%, #fff); color: var(--cor); display: grid; place-items: center; font-weight: 800; margin-bottom: .7rem; }
+  .card p { color: var(--suave); font-size: .93rem; margin-top: .3rem; }
+  .avaliacao { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: center; }
+  .numero { font-size: 4rem; font-weight: 800; line-height: 1; color: var(--cor); }
+  .estrelas { color: #f59e0b; letter-spacing: .12em; font-size: 1.3rem; }
+  .passos { counter-reset: passo; list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .passos li { counter-increment: passo; background: #fff; border: 1px solid #e5e7eb; border-radius: .9rem; padding: 1.2rem; }
+  .passos li::before { content: counter(passo); display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--cor); color: #fff; font-weight: 700; margin-bottom: .6rem; }
   .contato { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
   .contato p { margin-bottom: .5rem; }
-  iframe { width: 100%; height: 260px; border: 0; border-radius: .8rem; }
+  iframe { width: 100%; height: 270px; border: 0; border-radius: .9rem; }
+  .faixa { background: var(--cor); color: #fff; text-align: center; }
+  .faixa h2 { margin-bottom: .4rem; }
+  .faixa .botoes { justify-content: center; }
   footer { text-align: center; color: var(--suave); font-size: .85rem; padding: 2rem 1rem 6rem; }
-  .flutuante { position: fixed; right: 1rem; bottom: 1rem; background: #22c55e; color: #fff; border-radius: 999px; padding: .9rem 1.2rem; font-weight: 700; text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+  .flutuante { position: fixed; right: 1rem; bottom: 1rem; background: #22c55e; color: #fff; border-radius: 999px; padding: .9rem 1.2rem; font-weight: 700; text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.22); }
 </style>
 </head>
 <body>
-<div class="proposta"><b>Proposta de site</b> preparada pela ScantelburyDevs para Cooperar Climatização. Não é o site oficial da empresa; textos a confirmar.</div>
+<div class="proposta"><b>Proposta de site</b> preparada pela ScantelburyDevs para Cooperar Climatização. Não é o site oficial da empresa; textos e fotos a confirmar.</div>
+<nav><div class="caixa"><span class="marca"><span class="sigla">CC</span>Cooperar Climatização</span><a class="btn btn-zap" href="https://wa.me/5547992757742?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento.">WhatsApp</a></div></nav>
 <header>
   <div class="caixa">
     <span class="selo">Atendimento residencial e comercial em Blumenau</span>
     <h1>Projetos e instalação de ar-condicionado para casas e empresas</h1>
     <p class="sub">Instalação, manutenção e higienização de ar-condicionado em Blumenau e região, para casas e empresas.</p>
-    
     <div class="botoes"><a class="btn btn-zap" href="https://wa.me/5547992757742?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento.">Chamar no WhatsApp</a><a class="btn btn-tel" href="tel:047992757742">Ligar (47) 99275-7742</a></div>
   </div>
 </header>
 <section>
   <div class="caixa">
     <h2>O que fazemos</h2>
-    <div class="grade"><div class="card"><div class="icone">1</div><b>Projeto de climatização</b></div><div class="card"><div class="icone">2</div><b>Instalação</b></div><div class="card"><div class="icone">3</div><b>Manutenção preventiva</b></div><div class="card"><div class="icone">4</div><b>Higienização</b></div></div>
+    <div class="grade"><div class="card"><div class="icone">1</div><b>Projeto de climatização</b></div><div class="card"><div class="icone">2</div><b>Instalação</b><p>Infraestrutura, suporte e acabamento caprichado.</p></div><div class="card"><div class="icone">3</div><b>Manutenção preventiva</b><p>Revisão periódica para o aparelho durar mais e gastar menos.</p></div><div class="card"><div class="icone">4</div><b>Higienização</b><p>Limpeza completa das unidades, por um ar mais saudável.</p></div></div>
   </div>
 </section>
+
 <section class="cinza">
   <div class="caixa">
     <h2>Como funciona</h2>
-    <ol class="passos">
-      <li><b>Você chama</b> pelo WhatsApp ou telefone e conta o que precisa.</li>
-      <li><b>Orçamento sem compromisso</b>, com visita técnica quando necessário.</li>
-      <li><b>Serviço agendado</b> no dia e horário combinados, com limpeza ao final.</li>
-    </ol>
+    <ol class="passos"><li><b>Você chama</b><br>Pelo WhatsApp ou telefone, e conta o que precisa.</li><li><b>Orçamento sem compromisso</b><br>Com visita técnica quando necessário.</li><li><b>Serviço agendado</b><br>No dia e horário combinados, com limpeza ao final.</li></ol>
   </div>
 </section>
 <section>
@@ -74,6 +94,13 @@
       <p>Telefone: (47) 99275-7742</p>
     </div>
     <iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Cooperar%20Climatiza%C3%A7%C3%A3o%2C%20R.%20Alm.%20Barroso%2C%20909%20-%20Sala%20806%20-%20Blumenau%20-%20SC&output=embed"></iframe>
+  </div>
+</section>
+<section class="faixa">
+  <div class="caixa">
+    <h2>Peça seu orçamento</h2>
+    <p>Resposta rápida, sem compromisso.</p>
+    <div class="botoes"><a class="btn btn-zap" href="https://wa.me/5547992757742?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento.">Chamar no WhatsApp</a><a class="btn btn-tel" href="tel:047992757742">Ligar (47) 99275-7742</a></div>
   </div>
 </section>
 <footer>Cooperar Climatização · Blumenau - SC</footer>
